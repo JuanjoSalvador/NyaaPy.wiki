@@ -1,4 +1,4 @@
-# NyaaPy Docs
+NyaaPy is an unofficial Python wrapper for NyaaPantsu API and wrapper for Nyaa.si (using web scraping).
 
 * [Installation](#installation)
 * [Example](#example)
@@ -14,5 +14,3 @@
 
 * [Categories and subcategories](#categories-and-subcategories)
 * [Contributions and development](#contributons-and-development)
-
-NyaaPy is an unofficial Python module written originally for make querys on Nyaa.si using CLI (nyaa-cli). Now NyaaPy allows you to make querys on Nyaa.si and NyaaPantsu using Python, web scraping and NP API.
