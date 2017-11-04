@@ -9,8 +9,8 @@ Returns a list of dictionarys with the search results.
 |Parameter| Type    |     |
 |---------|---------|-----|
 | keyword | String  | Keyword for the search query |
-| category| Integer | See [Categories list](https://github.com/JuanjoSalvador/NyaaPy/wiki/List-of-categories-and-subcategories) |
-| subcategory | Integer | See [Categories list](https://github.com/JuanjoSalvador/NyaaPy/wiki/List-of-categories-and-subcategories) |
+| category| Integer | See [Categories list](https://github.com/JuanjoSalvador/NyaaPy/wiki/Categories-and-subcategories) |
+| subcategory | Integer | See [Categories list](https://github.com/JuanjoSalvador/NyaaPy/wiki/Categories-and-subcategories) |
 | filters | Integer | See [Filters list]() |
 | page    | Integer | Number between 0 and 1000 |
 
