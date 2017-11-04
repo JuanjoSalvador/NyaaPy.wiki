@@ -18,7 +18,8 @@ You can install the latest stable version of NyaaPy using Python's PIP.
 Or you can install the latest stable version (`master`) or development version (`dev`) using Setup.py.
 
     $ git clone https://github.com/JuanjoSalvador/NyaaPy.git
-    $ cd NyaaPy && pip install -r requirements.txt # Install the dependencies
+    $ cd NyaaPy
+    $ pip install -r requirements.txt
 
 **To install the latest stable**
 
