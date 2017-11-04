@@ -17,10 +17,10 @@ Returns a list of dictionarys with the search results.
 #### Example code
 
 ```python
-    Nyaa.search(keyword="koe no katachi", category=1)
+    Nyaa.search(keyword="Shoukoku no Altair", category=1)
 ```
 
-Returns
+Returns a list of dictionaries like this
 
 ```python
     'category': "Anime - English-translated",
