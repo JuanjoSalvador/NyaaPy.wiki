@@ -34,3 +34,7 @@ Returns a list of dictionaries like this
     'leechers': "286",
     'completed_downloads': "852"
 ```
+
+### Nyaa.news(number_of_results)
+
+Same as `Nyaa.search()` but takes a number as parameter and returns a list of dictionaries with the first n results of Nyaa.si frontpage. Usually the last uploaded torrents.
