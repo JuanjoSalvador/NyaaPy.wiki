@@ -3,11 +3,11 @@
 </div>
 <br><br>
 
-[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/JuanjoSalvador/NyaaPy/master/LICENSE.txt)
 ![](https://img.shields.io/badge/Python-3.5-green.svg)
-![](https://img.shields.io/badge/pypi-0.5.0-blue.svg)
 ![](https://img.shields.io/badge/Nyaa.si-supported-green.svg)
 ![](https://img.shields.io/badge/NyaaPantsu-supported-green.svg)
+[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/JuanjoSalvador/NyaaPy/master/LICENSE.txt)
+![](https://img.shields.io/badge/Version-0.5.0-blue.svg)
 
 NyaaPy is an unofficial Python wrapper for NyaaPantsu API and Nyaa.si (using web scraping).
 
