@@ -38,3 +38,11 @@ Returns a list of dictionaries like this
 ### Nyaa.news(number_of_results)
 
 Same as `Nyaa.search()` but takes a number as parameter and returns a list of dictionaries with the first n results of Nyaa.si frontpage. Usually the last uploaded torrents.
+
+|Parameter| Type    |     |
+|---------|---------|-----|
+| number of results | Integer | Number of results you want to see |
+
+```python
+    Nyaa.news(20)
+```
