@@ -1,7 +1,6 @@
 NyaaPy is an unofficial Python wrapper for NyaaPantsu API and wrapper for Nyaa.si (using web scraping).
 
 * [Installation](#installation)
-* [Example](#example)
 * [Nyaa.si]()
     * [Methods](#methods)
         * [search()](#search)
