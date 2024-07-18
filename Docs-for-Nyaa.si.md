@@ -4,7 +4,7 @@ For this purpose I'm using BeautifulSoup.
 
 ### Nyaa.search(keyword, [category, subcategory, filters, page])
 
-Returns a list of dictionarys with the search results.
+Returns a list of dictionaries with the search results.
 
 |Parameter| Type    |     |
 |---------|---------|-----|
@@ -20,7 +20,7 @@ Returns a list of dictionarys with the search results.
     Nyaa.search(keyword="Shoukoku no Altair", category=1)
 ```
 
-Returns a list of dictionaries like this
+Returns a list of `Torrent` objects.
 
 ```python
     'category': "Anime - English-translated",
@@ -35,14 +35,14 @@ Returns a list of dictionaries like this
     'completed_downloads': "852"
 ```
 
-### Nyaa.news(number_of_results)
+### Nyaa.last_uploads(number_of_results)
 
-Same as `Nyaa.search()` but takes a number as parameter and returns a list of dictionaries with the first n results of Nyaa.si frontpage. Usually the last uploaded torrents.
+Returns a list of `Torrent` objects with most recent uploads from Nyaa site.
 
 |Parameter| Type    |     |
 |---------|---------|-----|
 | number of results | Integer | Number of results you want to see |
 
 ```python
-    Nyaa.news(20)
+    Nyaa.last_uploads(20)
 ```
